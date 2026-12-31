@@ -1,0 +1,11 @@
+{
+  "packageName": "com.yiriye.journal.hc",
+  "versionCode": 100004,
+  "versionName": "OnePage-hc4.14.0",
+  "size": 7142566,
+  "sha256": "9c81b40f8d6d35ad9d60f0848f3033bf2657bdda92b51aaf4aa78a1e70fa9bcf",
+  "notes": "增加 B10om GitHub 更新入口，保留原版更新检查和卸载保留数据功能。",
+  "minSdk": 26,
+  "signedPayload": "eyJwYWNrYWdlTmFtZSI6ICJjb20ueWlyaXllLmpvdXJuYWwuaGMiLCAidmVyc2lvbkNvZGUiOiAxMDAwMDQsICJ2ZXJzaW9uTmFtZSI6ICJPbmVQYWdlLWhjNC4xNC4wIiwgInNpemUiOiA3MTQyNTY2LCAic2hhMjU2IjogIjljODFiNDBmOGQ2ZDM1YWQ5ZDYwZjA4NDhmMzAzM2JmMjY1N2JkZGE5MmI1MWFhZjRhYTc4YTFlNzBmYTliY2YiLCAibm90ZXMiOiAi5aKe5YqgIEIxMG9tIEdpdEh1YiDmm7TmlrDlhaXlj6PvvIzkv53nlZnljp/niYjmm7TmlrDmo4Dmn6Xlkozljbjovb3kv53nlZnmlbDmja7lip/og73jgIIiLCAibWluU2RrIjogMjZ9",
+  "signature": "RCpaxm6UMH6tzeNzGYXHgmdfU9DXAG2O9g/04YEnQJ58yx+wSNk4M0MepuycxT2SQFxzeO2TzT1jzFJGF42pi9zr6X3Oos3a9rzA7ZBd5AgNdu2r4jqz6JRTloNsGWVxzVm/SSlrOTto/ABpDdMouygB0XFMDscjB4zh9YpCVp+9k4vgPmFayg4xingnU1PzG+ttFlT3h0iaXulc9fr9M8T62ZB93jTI7RuvL+kUlOrd4aIPhRiQ5pLlUVRj6r/+GMIZthwAojj/1NQeB+0upHWEMVfN+pFXUSTwXXQnwFX13uGGgYuTE8YkPsJPF83HapzRV+HyYuek9s2ngZUE5ujTDWcRhHUtwuyBQ2Sjgwa2OkZf4hOm1hbNScslLtxbqT4Csz7S8pj9m/VSoaNzW420JF7XvvsUZfotpwyCO8ehN63w4JwuWJ8nhue5mA6X74jFy6f+oN8EzthgNruvmpHXtEPii7z9fYh3928iMTkqs6Wf+RLH5xlOahNWkhJ8"
+}
